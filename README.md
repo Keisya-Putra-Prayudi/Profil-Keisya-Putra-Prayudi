@@ -26,7 +26,7 @@
 
 ### Tentang Saya
 
-Halo! Saya **Keisya Putra Prayudi** (biasa dipanggil **Keiii**, **Keisya**, atau **Putra**), pelajar asal **Kota Bogor, Jawa Barat**, kelahiran **12 November 2010**. Saya terbiasa belajar secara mandiri dengan mengurai permasalahan kompleks menjadi langkah-langkah logis yang terstruktur dan dapat diselesaikan secara bertahap.
+Halo! Saya **Keisya Putra Prayudi** (biasa dipanggil **Keiii**, **Keisya**, atau **Putra**), pelajar asal **Kota Bogor, Jawa Barat**. Saya terbiasa belajar secara mandiri dengan mengurai permasalahan kompleks menjadi langkah-langkah logis yang terstruktur dan dapat diselesaikan secara bertahap.
 
 Saya memiliki ketertarikan lintas disiplin antara **sains dan teknologi** (matematika olimpiade, biologi, kimia, serta pemrograman Python) dengan **ilmu sosial dan humaniora** (ilmu pengetahuan sosial, kajian hukum, dinamika sosial, serta kebijakan politik). Saat ini, saya tengah memperdalam pembelajaran mandiri sebagai persiapan berkompetisi pada ajang **Olimpiade Sains Nasional (OSN)**. Seluruh dokumentasi resmi perjalanan akademik dan karya saya dapat diakses melalui situs portofolio di **[keiii-portofolio-v6.netlify.app](https://keiii-portofolio-v6.netlify.app/)**.
 
