@@ -62,7 +62,7 @@ Di luar kegiatan belajar formal, saya menekuni berbagai hobi yang menyeimbangkan
 4. **Pemrograman dan Penulisan Digital**
    - Mengeksplorasi pembuatan program utilitas sederhana menggunakan **Python**, merancang halaman situs web portofolio pribadi, serta menulis ulasan olahraga (seperti profil klub sepak bola **FC Barcelona** di platform **Blogger**) dan tulisan opini atau refleksi di **Substack (`Keiii Caesar`)**.
 
-5. **Bermain Gim**
+5. **Bermain Game**
    - Memanfaatkan waktu luang dengan bermain gim sebagai sarana hiburan seimbang sekaligus melatih kecepatan pengambilan keputusan, koordinasi, dan pemikiran taktis.
 
 ---
