@@ -151,7 +151,7 @@ Situs web portofolio terpadu yang memuat profil pelajar Kota Bogor, rekam jejak 
 
 ### About Me
 
-Hello! I am **Keisya Putra Prayudi** (commonly known as **Keiii**, **Keisya**, or **Putra**), a student from **Bogor City, West Java, Indonesia**, born on **November 12, 2010**. I am accustomed to independent self-study by breaking down complex problems into logical, structured, and actionable steps.
+Hello! I am **Keisya Putra Prayudi** (commonly known as **Keiii**, **Keisya**, or **Putra**), a student from **Bogor City, West Java, Indonesia**. I am accustomed to independent self-study by breaking down complex problems into logical, structured, and actionable steps.
 
 I maintain a multidisciplinary interest bridging **science and technology** (olympiad mathematics, biology, chemistry, and Python programming) with **social sciences and humanities** (social studies, legal analysis, social dynamics, and public policy). Currently, I am pursuing deeper self-study in preparation for the **National Science Olympiad (OSN)**. Full documentation of my academic journey and projects is available on my official portfolio website at **[keiii-portofolio-v6.netlify.app](https://keiii-portofolio-v6.netlify.app/)**.
 
