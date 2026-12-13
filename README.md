@@ -36,7 +36,7 @@ Saya memiliki ketertarikan lintas disiplin antara **sains dan teknologi** (matem
 
 | No. | Bidang Fokus | Uraian Aktivitas & Kompetensi |
 | :---: | :--- | :--- |
-| **1** | **Olimpiade** | Berpartisipasi aktif dalam ajang kompetisi olimpiade untuk melatih ketajaman logika, penalaran analitis, serta pemecahan masalah secara sistematis. |
+| **1** | **Olimpiade** | Berpartisipasi aktif dalam ajang kompetisi olimpiade nasional untuk melatih ketajaman logika, penalaran analitis, serta pemecahan masalah secara sistematis. |
 | **2** | **Olahraga & Seni** | Menjaga keseimbangan pengembangan diri melalui kegiatan olahraga untuk melatih kedisiplinan dan sportivitas, serta karya seni untuk mengasah kreativitas. |
 | **3** | **Pemrograman Python** | Mengembangkan program utilitas berbasis antarmuka baris perintah menggunakan Python 3 dengan penerapan logika perulangan, pengolahan teks, dan pengacakan karakter. |
 | **4** | **Riset Kebencanaan** | Mengkaji fenomena bencana alam di Indonesia berdasarkan dampak sosial-ekonomi dan landasan hukum penanggulangan bencana untuk edukasi masyarakat. |
@@ -161,7 +161,7 @@ I maintain a multidisciplinary interest bridging **science and technology** (oly
 
 | No. | Focus Area | Activities & Competencies |
 | :---: | :--- | :--- |
-| **1** | **Academic Olympiads** | Actively competing in olympiad events to sharpen logical reasoning, analytical thinking, and structured problem-solving skills. |
+| **1** | **Academic Olympiads** | Actively competing in national olympiad events to sharpen logical reasoning, analytical thinking, and structured problem-solving skills. |
 | **2** | **Sports & Arts** | Cultivating personal balance through sports to build discipline and sportsmanship, alongside arts to nurture visual creativity. |
 | **3** | **Python Programming** | Developing Command Line Interface (CLI) utility programs in Python 3 using loops, string manipulation, user input handling, and randomization. |
 | **4** | **Disaster Research** | Analyzing natural disaster emergencies in Indonesia from socio-economic and legal perspectives to promote public disaster literacy. |
